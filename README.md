@@ -2,8 +2,6 @@
 
 Production-ready React + Firebase admin dashboard for managing Islamic historical places used by the Flutter app.
 
-**🚀 [Deploy to Vercel](https://vercel.com/new/clone?repository-url=https://github.com/umarhash-code/admin-panel)**
-
 ## Features
 
 - Admin login with Firebase Authentication (email + password)
@@ -146,20 +144,6 @@ npm run build
 # Preview production build
 npm run preview
 ```
-
-## Deployment
-
-### Deploy to Vercel (Recommended)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/umarhash-code/admin-panel)
-
-**See [VERCEL_DEPLOYMENT.md](./VERCEL_DEPLOYMENT.md) for detailed instructions**
-
-### Quick Vercel Setup
-1. Push code to GitHub
-2. Visit [vercel.com](https://vercel.com)
-3. Import this repository
-4. Add Firebase environment variables
-5. Deploy automatically
 
 ## Environment Variables
 
